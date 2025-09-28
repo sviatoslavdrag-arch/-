@@ -1,0 +1,38 @@
+# Отчёт: {{ topic }} ({{ segment }}) — {{ geo }} — {{ period_from }}–{{ period_to }}
+
+**Цель:** {{ goal }}
+**Уточнения:** {{ details }}
+
+## Сводка
+Источников: {{ stats.total_sources }} (уникальных {{ stats.unique_sources }})
+
+## Разделы
+{{ sections.market_overview }}
+
+---
+{{ sections.audience }}
+
+---
+{{ sections.competitors }}
+
+---
+{{ sections.channels }}
+
+---
+{{ sections.prices_and_unit }}
+
+---
+{{ sections.creatives }}
+
+---
+{{ sections.frameworks }}
+
+---
+{{ sections.test_plan }}
+
+---
+{{ sections.risks }}
+
+## Источники
+{% for item in sources %}- {{ item.title }} — {{ item.url }}
+{% endfor %}
